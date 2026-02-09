@@ -29,6 +29,9 @@
       "eas": {
         "projectId": "c3e99239-8685-4698-bcfe-150d93fac6a2"
       }
-    }
+    },
+    "plugins": [
+      "expo-web-browser"
+    ]
   }
 }
