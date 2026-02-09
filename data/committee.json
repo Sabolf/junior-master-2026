@@ -1,0 +1,63 @@
+{
+    "chairman" :  [
+        {
+            "id" : "jan_zab",
+            "name" : "Jan Zabrzyński"
+        },
+        {
+            "id" : "szy_gry",
+            "name" : "Szymon Gryckiewicz "
+        }
+    ],
+    "organizers" : [
+        {"id" : "mac_bia","name" : "Maciej Biały"},
+        {"id" : "rom_brz","name" : "Roman Brzóska"},
+        {"id" : "rad_gra","name" : "Radosław Grabowski"},
+        {"id" : "szy_gry","name" : "Szymon Gryckiewicz"},
+        {"id" : "mar_jar","name" : "Martyna Jarocka"},
+        {"id" : "mac_kar","name" : "Maciej Karaczun"},
+        {"id" : "rad_ken","name" : "Radosław Kentzer"},        
+        {"id" : "mar_kul","name" : "Marek Kulczyk"},
+        {"id" : "pat_kla","name" : "Patryk Kłaptocz"},
+        {"id" : "hub_lap","name" : "Hubert Laprus"},
+        {"id" : "bar_mac","name" : "Bartosz Maciąg"},        
+        {"id" : "luk_pac","name" : "Łukasz Paczesny"},
+        {"id" : "paw_sko","name" : "Paweł Skowronek"},
+        {"id" : "luk_sto","name" : "Łukasz Stołowski"},             
+        {"id" : "jan_zab","name" : "Jan Zabrzyński"}        
+    ],
+    "sciences" : [
+        {"id" : "mac_bia","name" : "Maciej Biały"},
+        {"id" : "adr_bla","name" : "Adrian Błasiak"},
+        {"id" : "dom_buz","name" : "Dominik Buzalski"}, 
+        {"id" : "mar_dom","name" : "Marcin Domżalski"},
+        {"id" : "ali_faf","name" : "Alicja Fąfara"}, 
+        {"id" : "jar_fel","name" : "Jarosław Feluś"},         
+        {"id" : "szy_gry","name" : "Szymon Gryckiewicz"},
+        {"id" : "krz_guz","name" : "Krzysztof Guzowski"},
+        {"id" : "mic_had","name" : "Michał Hadała"},
+        {"id" : "jak_kas","name" : "Jakub Kaszyński"},
+        {"id" : "pat_kla","name" : "Patryk Kłaptocz"},
+        {"id" : "ale_kro","name" : "Aleksandra Królikowska"},
+        {"id" : "mar_kul","name" : "Marek Kulczyk"},
+        {"id" : "ada_kwa","name" : "Adam Kwapisz"}, 
+        {"id" : "hub_lap","name" : "Hubert Laprus"},
+        {"id" : "luk_lap","name" : "Łukasz Łapaj"},
+        {"id" : "luk_pac","name" : "Łukasz Paczesny"},
+        {"id" : "bog_sad","name" : "Bogusław Sadlik"},
+        {"id" : "mal_ser","name" : "Małgorzata Serafin-Król"},
+        {"id" : "rad_kro","name" : "Radosław Król"},
+        {"id" : "mic_sko","name" : "Michał Skowronek"},
+        {"id" : "luk_sto","name" : "Łukasz Stołowski"},
+        {"id" : "daw_szw","name" : "Dawid Szwedowski"},
+        {"id" : "wal_woz","name" : "Waldemar Woźniak"},
+        {"id" : "jan_zab","name" : "Jan Zabrzyński"}        
+
+    ]
+}
+
+
+                  						
+
+
+
